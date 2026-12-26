@@ -1,6 +1,8 @@
+# API server and SQLite persistence
 fastapi>=0.162.5,<0.163
 uvicorn>=0.34,<1
 SQLAlchemy>=2.0,<2.1
-pydantic>=2.10,<3
+pydantic[email]>=2.10,<3
+# API tests
 pytest>=8,<10
 httpx2>=2.10,<3
